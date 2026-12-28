@@ -29,11 +29,5 @@
         "tsx": "^4.23.16",
         "typescript": "^5.9.3",
         "vitest": "^4.1.12"
-    },
-    "pnpm": {
-        "overrides": {
-            "onnxruntime-node>tar": "^8.0.2",
-            "repomix>tar": "^8.0.2"
-        }
     }
 }
